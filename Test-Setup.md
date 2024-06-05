@@ -1,0 +1,21 @@
+# Coverage
+Die Anwendung verwendet für die Coverage Berichte das Python Package "coverage". Damit Coverage Berichte erstellen werden können, müssen die Befehle der Tests mit
+
+`coverage run manage.py test` ausgeführt werden. Um den Bericht als XML-Datei zur Verfügung zu stellen muss `coverage xml -o coverage-reports/coverage.xml` ausgeführt werden. Dies erstellt den Bericht im angegebene Verzeichnis "[coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)/[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" (Wichtig für die spätere Analyse mit SonarQube)
+
+## Anpassungen des Coverage-Berichts in der CI
+- Damit bei der statischen Analyse SonarQube Zugriff auf den Bericht hat, werden die Berichte im Verzeichnis "[src/coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)" als "[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" abgelegt. 
+- Die Tests mit dem Package Coverage werden im Ordner "src" und der von dem Framework Django mitgelieferten Testmöglichkeiten "manage.py test" ausgeführt
+- Der Bericht wird in der CI so angepasst, dass dieser von SonarQube (Docker Version) erfasst werden kann. Da SonarQube in einem eigenständigen Container läuft, muss der Bericht auf den Mount des Containers angepasst werden. Von `<source>/home/runner/work/sqs-application/sqs-application/src</source>` zu `<source>/usr/src/</source>`.
+- Der Bericht wird danach von der CI in das Repository gepushed.
+
+# ArchUnit
+Die Anwendung verwendet das Python Package "import-linter" für die Überprüfung der Architekturregeln. In der Datei [.importlinter](https://github.com/Major-Wudy/sqs-application/blob/main/src/.importlinter) sind alle Architekturregeln hinterlegt.
+1. Die Models dürfen keine externen Bibliotheken wie Django, rest_framework etc importieren
+2. Die Models dürfen keine Services und Migrations implementieren
+3. Die Domain Services dürfen Models importieren aber keine Infrastruktur Services
+4. Die Infrastruktur Services dürfen Domain Services importieren
+5. Die Infrastruktur Services dürfen keine Models direkt importieren. Diese dürfen nur indirekt über die Domain Services als Importkette erreichbar sein.
+
+Damit wird geprüft, dass die Abhängigkeiten linear zwischen den Schichten bis zum Kern der Anwendung verlaufen und eingehalten werden. Es sollen keine Schichten umgangen werden.  
+
