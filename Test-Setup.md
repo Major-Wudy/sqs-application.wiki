@@ -6,7 +6,7 @@ Die Anwendung verwendet für die Coverage Berichte das Python Package "coverage"
 ## Anpassungen des Coverage-Berichts in der CI
 - Damit bei der statischen Analyse SonarQube Zugriff auf den Bericht hat, werden die Berichte im Verzeichnis "[src/coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)" als "[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" abgelegt. 
 - Die Tests mit dem Package Coverage werden im Ordner "src" und der von dem Framework Django mitgelieferten Testmöglichkeiten "manage.py test" ausgeführt
-- Der Bericht wird in der CI so angepasst, dass dieser von SonarQube (Docker Version) erfasst werden kann. Da SonarQube in einem eigenständigen Container läuft, muss der Bericht auf den Mount des Containers angepasst werden. Von `<source>/home/runner/work/sqs-application/sqs-application/src</source>` zu `<source>/usr/src/</source>`.
+- Der Bericht wird in der CI so angepasst, dass dieser von [SonarQube](https://github.com/Major-Wudy/sqs-application/wiki/Statische-Analysen#sonarqube)(Docker Version) erfasst werden kann. Da SonarQube in einem eigenständigen Container läuft, muss der Bericht auf den Mount des Containers angepasst werden. Von `<source>/home/runner/work/sqs-application/sqs-application/src</source>` zu `<source>/usr/src/</source>`.
 - Der Bericht wird danach von der CI in das Repository gepushed.
 
 # ArchUnit
