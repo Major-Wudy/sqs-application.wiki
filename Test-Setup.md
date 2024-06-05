@@ -1,7 +1,7 @@
 # Coverage
 Die Anwendung verwendet für die Coverage Berichte das Python Package "coverage". Damit Coverage Berichte erstellen werden können, müssen die Befehle der Tests mit
 
-`coverage run manage.py test` ausgeführt werden. Um den Bericht als XML-Datei zur Verfügung zu stellen muss `coverage xml -o coverage-reports/coverage.xml` ausgeführt werden. Dies erstellt den Bericht im angegebene Verzeichnis "[coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)/[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" (Wichtig für die spätere Analyse mit SonarQube)
+`coverage run manage.py test` ausgeführt werden. Um den Bericht als XML-Datei zur Verfügung zu stellen muss `coverage xml -o coverage-reports/coverage.xml` ausgeführt werden. Dies erstellt den Bericht im angegebene Verzeichnis "[coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)/[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" (Wichtig für die spätere Analyse mit [SonarQube](https://github.com/Major-Wudy/sqs-application/wiki/Statische-Analysen#sonarqube))
 
 ## Anpassungen des Coverage-Berichts in der CI
 - Damit bei der statischen Analyse SonarQube Zugriff auf den Bericht hat, werden die Berichte im Verzeichnis "[src/coverage-reports](https://github.com/Major-Wudy/sqs-application/tree/main/src/coverage-reports)" als "[coverage.xml](https://github.com/Major-Wudy/sqs-application/blob/main/src/coverage-reports/coverage.xml)" abgelegt. 
