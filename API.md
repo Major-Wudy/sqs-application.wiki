@@ -13,3 +13,6 @@ Ein Token für die API kann über den Befehl `python src/manage.py drf_create_to
 
 # Framework
 Damit mit dem verwendeten [Framework Django](https://github.com/Major-Wudy/sqs-application/wiki/Framework) eine API zur Verfügung gestellt werden kann, wurde das Python Package "django_rest_framework" verwendet. Dieses liefert alle notwendigen Funktionen für das Erstellen einer funktionsfähigen API im Umfeld des Python [Frameworks Django](https://github.com/Major-Wudy/sqs-application/wiki/Framework).  
+
+# Tests
+Die API der Anwendung kann mit [hochgefahrenen](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#wiremock) und [vernetzten] Docker Containern (https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#network) getestet werden. Hierfür wurde extra eine eigene Testdatei programmiert: [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py). Weitere Anweisungen können dem [Test Setup - Unittests](https://github.com/Major-Wudy/sqs-application/wiki/Test-Setup#unittests) entnommen werden.
