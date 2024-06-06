@@ -1,5 +1,5 @@
 # Depandabot
-Die Abhängigkeiten des Projekts werden mit [Dependabot](https://docs.github.com/de/code-security/dependabot)geprüft und werden per [Github Action](https://github.com/Major-Wudy/sqs-application/actions/workflows/dependabot/dependabot-updates) geupdated wenn notwendig.
+Die Abhängigkeiten des Projekts werden mit [Dependabot](https://docs.github.com/de/code-security/dependabot) geprüft und werden per [Github Action](https://github.com/Major-Wudy/sqs-application/actions/workflows/dependabot/dependabot-updates) geupdated wenn notwendig.
 
 Die Github Action läuft täglich und prüft die Requirements Datei des Projektes für die verwendeten Packages 
 
