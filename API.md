@@ -12,4 +12,4 @@ Ein Token für die API kann über den Befehl `python src/manage.py drf_create_to
 Über http://host:port/api/v1/schema/swagger-ui/ ist die grafische Oberfläche der API abgebildet nach OpenApi Spezifikation 3.0 diese ist im Python Package "drf-spectacular" enthalten, welches bei der Verwendung von Swagger OpenAPI und einer API mit dem Framework Django notwendig ist.
 
 # Framework
-Damit mit dem verwendeten Framework Django eine API zur Verfügung gestellt werden kann, wurde das Python Package "django_rest_framework" verwendet. Dieses liefert alle notwendigen Funktionen für das Erstellen einer funktionsfähigen API im Umfeld des Python Frameworks Django.  
+Damit mit dem verwendeten [Framework Django](https://github.com/Major-Wudy/sqs-application/wiki/Framework) eine API zur Verfügung gestellt werden kann, wurde das Python Package "django_rest_framework" verwendet. Dieses liefert alle notwendigen Funktionen für das Erstellen einer funktionsfähigen API im Umfeld des Python [Frameworks Django](https://github.com/Major-Wudy/sqs-application/wiki/Framework).  
