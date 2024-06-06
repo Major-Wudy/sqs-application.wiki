@@ -3,7 +3,7 @@ Die Anwendung verwendet für die Unittests nicht die im Framework mitgelieferte 
 
 Sowohl [tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/tests.py) und [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py) verwenden das Package unittest. Wobei [tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/tests.py) über den Befehl `coverage src/manage.py test` getestet werden kann und [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py) mit `python -m unittest src/application/api_tests.py` getestet werden kann. 
 
-Der Unterschied liegt darin, dass für [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py) der Wiremock Container hochgefahren werden muss, damit die Tests erfolgreich sind. Beschreibung hierfür siehe Wiremock
+Der Unterschied liegt darin, dass für [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py) der [Wiremock](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock) Container hochgefahren werden muss, damit die Tests erfolgreich sind. Beschreibung hierfür siehe [Wiremock](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock)
 
 # Coverage
 Die Anwendung verwendet für die Coverage Berichte das Python Package "coverage". Damit Coverage Berichte erstellen werden können, müssen die Befehle der Tests mit
