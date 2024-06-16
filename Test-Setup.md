@@ -21,8 +21,10 @@ Die Anwendung verwendet das Python Package "import-linter" für die Überprüfun
 1. Die Models dürfen keine externen Bibliotheken wie Django, rest_framework etc importieren
 2. Die Models dürfen keine Services und Migrations implementieren
 3. Die Domain Services dürfen Models importieren aber keine Infrastruktur Services
-4. Die Infrastruktur Services dürfen Domain Services importieren
-5. Die Infrastruktur Services dürfen keine Models direkt importieren. Diese dürfen nur indirekt über die Domain Services als Importkette erreichbar sein.
+4. Das Domain Service Interface darf Domain Services implementieren aber keine Infrastruktur Services
+5. Die Infrastruktur Services darf nur das Domain Service Interface
+6. Die Infrastruktur Services dürfen keine Models direkt importieren. Diese dürfen nur indirekt über die Domain Services als Importkette erreichbar sein.
+7. Das Database Service Interface darf keine Domain Services implementieren
 
 Damit wird geprüft, dass die Abhängigkeiten linear zwischen den Schichten bis zum Kern der Anwendung verlaufen und eingehalten werden. Es sollen keine Schichten umgangen werden.  
 
