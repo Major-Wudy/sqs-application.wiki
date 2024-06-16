@@ -10,7 +10,7 @@ Die Anwendung ist virtualisiert in einem Docker-Container und kann darüber gete
 - `docker-compose down -v` wenn ebenfalls die Volumes (Datenbank) gelöscht werden soll
 
 # MySQL 
-Die Anwendung verwendet einen MySQL-Docker-Container als Datenbank. Dieser ist als Abhängigkeit in der [docker-compose.yaml](https://github.com/Major-Wudy/sqs-application/blob/dev/docker-compose.yaml) genannt und wird darüber erzeugt. Die notwendigen Packages werden im Basis-Image im [Dockerfile](https://github.com/Major-Wudy/sqs-application/blob/dev/src/Dockerfile) installiert.
+Die Anwendung verwendet einen MySQL-Docker-Container als Datenbank. Dieser ist als Abhängigkeit in der [docker-compose.yaml](https://github.com/Major-Wudy/sqs-application/blob/dev/docker-compose.yaml) genannt und wird darüber erzeugt. Die notwendigen Packages werden im Basis-Image im [Dockerfile](https://github.com/Major-Wudy/sqs-application/blob/dev/src/Dockerfile) installiert. Ist in der docker-compose.yaml eingebettet und starten mit der Coreanwendung
 
 ## Start Befehl
 siehe Core Application
@@ -19,16 +19,16 @@ siehe Core Application
 siehe Core Application
 
 # Wiremock
-Im Test Setup der Anwendung wird [Wiremock-Docker](https://github.com/wiremock/wiremock-docker) verwendet um die 3rd Party API abzubilden. Näheres zu Wiremock im Projekt [hier](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock)
+Im Test Setup der Anwendung wird [Wiremock-Docker](https://github.com/wiremock/wiremock-docker) verwendet um die 3rd Party API abzubilden. Näheres zu Wiremock im Projekt [hier](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock). Ist in der docker-compose.yaml eingebettet und starten mit der Coreanwendung
 
-## Start Befehl
+## Start Befehl (Wenn nicht über docker-compose gestartet)
 Wechsle in das Root-Verzeichnis der Anwendung
 `docker run -it -p 8080:8080 -v $PWD/wiremock/stubs:/home/wiremock --name wiremock wiremock/wiremock:latest`
 
 # Locust Last Performance
-Im Test Setup der Anwendung wird [locust](https://docs.locust.io/en/stable/running-in-docker.html) als Docker-Container verwendet, um Last Performance Tests durchzuführen. Näheres zu Locust [hier](https://github.com/Major-Wudy/sqs-application/wiki/Locust)
+Im Test Setup der Anwendung wird [locust](https://docs.locust.io/en/stable/running-in-docker.html) als Docker-Container verwendet, um Last Performance Tests durchzuführen. Näheres zu Locust [hier](https://github.com/Major-Wudy/sqs-application/wiki/Locust). Ist in der docker-compose.yaml eingebettet und starten mit der Coreanwendung
 
-## Start Befehl
+## Start Befehl (Wenn nicht über docker-compose gestartet)
 Wechsle in das Root-Verzeichnis der Anwendung
 `docker run -p 8089:8089 -v $PWD:/mnt/locust locustio/locust -f /mnt/locust/locustfile.py`
 
@@ -39,7 +39,7 @@ Zur Statischen Code Analyse wird [SonarQube](https://hub.docker.com/_/sonarqube/
 ## Start Befehl
 `docker run -d --name sonarqube -e SONAR_ES_BOOTSTRAP_CHECKS_DISABLE=true -p 9000:9000 sonarqube:latest`
 
-# Network
+# Network (Nur notwendig, wenn die Container separat und nicht über docker-compose gestartet werden)
 Damit die Container untereinander kommunizieren können, müssen diese noch in ein und dasselbe Netzwerk. Hierfür kann das Docker network verwendet werden. 
 1. Netzwerk erstellen `docker network create YourNetwork`
 2. Core Application hinzufügen `docker network connect YourNetwork Core-Application-Container-Name`
