@@ -39,6 +39,9 @@ Zur Statischen Code Analyse wird [SonarQube](https://hub.docker.com/_/sonarqube/
 ## Start Befehl
 `docker run -d --name sonarqube -e SONAR_ES_BOOTSTRAP_CHECKS_DISABLE=true -p 9000:9000 sonarqube:latest`
 
+# ATDD - Karate
+Für Akzeptanztest driven development wird das Framework Karate verwendet. Näheres auf der [Wiki Seite](https://github.com/Major-Wudy/sqs-application/wiki/ATDD). Dieses Framework wird ebenfalls als Docker verwendet und ist in der docker-compose.yaml angelegt. Tests werden über die Pipeline ausgeführt.
+
 # Network (Nur notwendig, wenn die Container separat und nicht über docker-compose gestartet werden)
 Damit die Container untereinander kommunizieren können, müssen diese noch in ein und dasselbe Netzwerk. Hierfür kann das Docker network verwendet werden. 
 1. Netzwerk erstellen `docker network create YourNetwork`
