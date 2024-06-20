@@ -5,6 +5,11 @@ Sowohl [tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/app
 
 Der Unterschied liegt darin, dass für [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py) der [Wiremock](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock) Container hochgefahren werden muss, damit die Tests erfolgreich sind. Beschreibung hierfür siehe [Wiremock](https://github.com/Major-Wudy/sqs-application/wiki/Wiremock)
 
+## Auszug aus der Github Action 
+![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/f3ef610f-927e-4875-80d8-54e0019f8456)
+
+_Stand 20.06.2024_
+
 # Coverage
 Die Anwendung verwendet für die Coverage Berichte das Python Package "coverage". Damit Coverage Berichte erstellen werden können, müssen die Befehle der Tests mit
 
