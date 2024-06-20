@@ -33,6 +33,11 @@ Die Anwendung verwendet das Python Package "import-linter" für die Überprüfun
 
 Damit wird geprüft, dass die Abhängigkeiten linear zwischen den Schichten bis zum Kern der Anwendung verlaufen und eingehalten werden. Es sollen keine Schichten umgangen werden.  
 
+## Auszug aus der Github Action
+![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/9ebcbd57-896b-4345-b5e7-2be672c7341a)
+
+_Stand 20.06.2024_
+
 # Testen während der Entwicklung
 Wird gerade entwickelt und es sollen Tests ausgeführt werden, kann bei laufendem [Core Application Container](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#core-application) dieser Befehl `docker exec -it sqs-application-web-1 bash` ausgeführt werden. Danach in den Ordner `cd src` und `python manage.py test` oder `python -m unittest application/api_tests.py` ausführen. Für die API Tests muss der [Wiremock Container](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#wiremock) gestartet und mit dem Core Application Container [vernetzt](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#network) sein.
 
