@@ -16,3 +16,8 @@ Damit mit dem verwendeten [Framework Django](https://github.com/Major-Wudy/sqs-a
 
 # Tests
 Die API der Anwendung kann mit [hochgefahrenen](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#wiremock) und [vernetzten](https://github.com/Major-Wudy/sqs-application/wiki/Infrastructure-as-code-(Iac)-mit-Docker#network) Docker Containern getestet werden. Hierfür wurde extra eine eigene Testdatei programmiert: [api_tests.py](https://github.com/Major-Wudy/sqs-application/blob/dev/src/application/api_tests.py). Weitere Anweisungen können dem [Test Setup - Unittests](https://github.com/Major-Wudy/sqs-application/wiki/Test-Setup#unittests) entnommen werden.
+
+## Auszug aus der Github Action 
+![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/edf56ec8-5a48-491a-8e0f-431c6152d18d)
+
+_Stand 20.06.2024_
