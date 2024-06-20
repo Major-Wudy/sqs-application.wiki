@@ -2,41 +2,23 @@
 root
 
 ├── src
-
 │   ├── application
-
 │   │   ├── models
-
 │   │   │   ├── activity
-
 │   │   │   │   └── activity_type.py
-
 │   │   │   ├── electricity
-
 │   │   │   │   ├── electricity.py
-
 │   │   │   │   └── electricity_unit.py
-
 │   │   │   ├── carbon 
-
 │   │   │   │   └── score.py
-
 │   │   │   ├── distance
-
 │   │   │   │   └── distance_unit.py   
-
 │   │   │   ├── flight
-
 │   │   │   │   ├── flight.py
-
 │   │   │   │   ├── iata_airport.py
-
 │   │   │   │   ├── cabin_class.py
-
 │   │   │   │   └── leg.py
-
 │   │   │   ├── fuel
-
 │   │   │   │   ├── fuel_combustion.py
 │   │   │   │   └── fue_source_type.py
 │   │   │   ├── shipping
