@@ -1,6 +1,6 @@
 # Anwendungsstruktur
-root
 ```
+root
 ├── src
 │   ├── application
 │   │   ├── models
