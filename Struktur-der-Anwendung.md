@@ -1,6 +1,6 @@
 # Anwendungsstruktur
 root
-
+```
 ├── src
 │   ├── application
 │   │   ├── models
@@ -51,3 +51,4 @@ root
 │   │   └── migrations
 │   └── Dockerfile
 └── docker-compose.yaml
+```
