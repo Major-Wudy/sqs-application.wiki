@@ -12,3 +12,7 @@ Dort können die User, die Spawnrate und der Host eingegeben werden. Wichtig ist
 # Ergebnisse
 ## Last Performance mit 100 Usern
 ![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/374812ee-754c-437b-8639-04deac76abc6)
+
+## Last Performance mit 100 Usern nach DB Anbindung
+![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/7b083b1e-d8e5-4139-a390-eb15fcd043c4)
+
