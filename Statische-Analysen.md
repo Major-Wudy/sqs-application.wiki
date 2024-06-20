@@ -30,6 +30,11 @@ Zur Verwendung des Scanners wird ebenfalls die Docker Version genutzt. Mit dem B
 
 
 # Aktueller Screenshot Übersicht SonarQube 
+## Übersicht
+![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/346ede1f-1bc5-43f2-bb80-50674b5f2c81)
+
+_Stand 20.06.2024_
+## Dashboard
 ![image](https://github.com/Major-Wudy/sqs-application/assets/47253607/682a1c0a-ff73-4014-9c45-3b932dc83702)
 
 _Stand 20.06.2024_
